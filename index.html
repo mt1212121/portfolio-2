@@ -1,5 +1,17 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" data-theme="wine" data-hdr="flip" class="hide-ribbon hide-badges hide-clients hide-numbers hide-timeline"><head>
+<script>
+if(window===top&&location.search==='?mobile'){
+ document.addEventListener('DOMContentLoaded',()=>{
+ const frame=document.createElement('iframe');
+ frame.title='معاينة الجوال';
+ frame.src='./?edition=5';
+ frame.style.cssText='display:block;width:min(390px,100%);height:min(844px,100dvh);border:none;margin:auto';
+ document.body.replaceChildren(frame);
+ document.body.style.background='#232323';
+ });
+}
+</script>
 <meta charset="utf-8">
 <script>
 /* جامع الأخطاء: يسجل أي خطأ/سكربت ما اشتغل قبل أي شي ثاني */
@@ -1193,7 +1205,44 @@ img,svg,video,canvas{max-width:100%}
   document.addEventListener('DOMContentLoaded',function(){apply(h.getAttribute('data-theme')||saved())});
 })();
 </script>
-<link rel="stylesheet" href="studio.css?v=4"></head>
+<link rel="stylesheet" href="studio.css?v=4"><style>
+#edition{width:100%;min-width:0;margin:auto;max-width:620px}
+#edition button{background:none;color:inherit;cursor:pointer;padding:0;border:none;font:inherit}
+#edition #prints{position:relative;display:block;width:100%;aspect-ratio:1.16;touch-action:pan-y pinch-zoom;user-select:none;-webkit-tap-highlight-color:transparent;cursor:grab}
+#prints img{position:absolute;inset:9% 8%;width:84%;height:82%;object-fit:cover;pointer-events:none;border-radius:5px;box-shadow:0 1px 3px #23140335,0 12px 26px -9px #22130555;transform:translateX(var(--offset)) rotate(var(--turn));transition:transform .45s cubic-bezier(.22,1,.36,1)}
+#edition .caption{display:flex;align-items:center;gap:3px;margin:6px 3% 0;border-block-start:1px solid var(--line);padding-block:9px}
+#edition .caption button{min-height:46px;min-width:44px;font:24px Arial}
+#edition #printName{font:700 clamp(16px,1.6vw,21px) inherit;font-family:inherit;font-size:clamp(16px,1.6vw,21px);font-weight:700;text-align:start;margin-inline-end:auto}
+#edition #printName:after{content:' ↖';font:17px Arial}
+#numberPrint{font:13px monospace;color:var(--muted);white-space:nowrap}
+#edition .caption button:hover{color:var(--pop)}
+#top .paper h1 i:after,#top .paper h1 i:before,#top .paper h1 .lastWord:after,#waBtn .wlive{display:none}
+#top .paper h1 i{background:none;color:inherit}
+#top .paper .lead{margin-block:20px 28px}
+#top .paper .btn{border-radius:4px}
+#top .paper .avail i{animation:none}
+#top .paper{padding-block:4vw 6vw}
+#works #grid .cover{border-radius:5px}
+#works #grid .cover img{transform:none}
+@media(max-width:820px){
+#top .hero.paper{gap:0;padding:22px 0 38px}
+#top .paper .herotext{display:contents}
+#top .paper .avail{align-self:flex-start;margin:0 0 10px}
+#top .paper h1.ar-h{width:100%;text-align:start;font-size:clamp(38px,12vw,65px);margin:0;line-height:1.14}
+#top .paper .stack{order:1;max-width:480px;margin:auto}
+#top .paper .lead{order:2;text-align:start;margin:14px auto 18px;width:100%;max-width:480px}
+#top .paper .cta{order:3;justify-content:start;width:100%;max-width:480px;margin:auto;flex-wrap:wrap}
+#top .paper .btn{padding-inline:12px}
+#edition .caption{margin-inline:0}
+#edition #prints{aspect-ratio:1.08}
+#edition #printName{font-size:15px}
+#edition .caption button{min-width:40px}
+body:has(.paper) #waBtn:not(:focus){visibility:hidden}
+body:has(.paper.past) #waBtn:not(:focus){visibility:visible}
+}
+@media(prefers-reduced-motion:reduce){#prints img{transition:none}}
+</style>
+</head>
 <body>
 <header><div class="wrap"><nav>
   <a class="logo" href="#top" aria-label="MT" id="hdrLogo"><i class="mk"></i></a>
@@ -1229,8 +1278,17 @@ img,svg,video,canvas{max-width:100%}
       </div>
     </div>
     <div class="stack">
+<div id="edition" hidden role="region" aria-label="مختارات من أعمالي">
+ <button id="prints" type="button"></button>
+ <div class="caption">
+ <button id="printName" type="button" aria-live="polite"></button>
+ <button type="button" id="beforePrint" aria-label="العمل السابق">→</button>
+ <output dir="ltr" id="numberPrint"></output>
+ <button type="button" id="afterPrint" aria-label="العمل التالي">←</button>
+ </div>
+</div>
 <button id="sculpture" type="button" aria-label="عرض شبكة بناء شعار MT" aria-pressed="false">
-<img src="mt-cobalt.webp" fetchpriority="high" width="1180" height="1180" alt="شعار MT المجسّم">
+<img src="mt-cobalt.webp" loading="lazy" width="1180" height="1180" alt="شعار MT المجسّم">
 <svg class="blueprint" viewBox="-660 -640 8320 8650" aria-hidden="true">
 <g fill="none" stroke="currentColor" stroke-width="12" opacity=".45"><path d="M0 -540V7900"/><path d="M1037 -540V7900"/><path d="M2074 -540V7900"/><path d="M2461 -540V7900"/><path d="M3498 -540V7900"/><path d="M4535 -540V7900"/><path d="M4922 -540V7900"/><path d="M5959 -540V7900"/><path d="M6996 -540V7900"/><path d="M-580 0H7570"/><path d="M-580 1037H7570"/><path d="M-580 2074H7570"/><path d="M-580 2465H7570"/><path d="M-580 3502H7570"/><path d="M-580 5804H7570"/><path d="M-580 6286H7570"/><path d="M-580 6841H7570"/><path d="M-580 7323H7570"/></g>
 <g fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-width="23"><path d="M1036.905 0 L6995.885 0 L6995.885 1036.905 C6995.885 1609.572 6531.647 2073.81 5958.98 2073.81 L0 2073.81 L0 1036.905 C0 464.238 464.238 0 1036.905 0 Z"/><path d="M2073.81 6285.906 L2073.81 2464.811 L1036.905 2464.811 C464.238 2464.811 0 2929.049 0 3501.716 L0 7322.811 L1036.905 7322.811 C1609.572 7322.811 2073.81 6858.573 2073.81 6285.906 Z"/><path d="M6995.885 6285.906 L6995.885 2464.811 L5958.98 2464.811 C5386.313 2464.811 4922.075 2929.049 4922.075 3501.716 L4922.075 7322.811 L5958.98 7322.811 C6531.647 7322.811 6995.885 6858.573 6995.885 6285.906 Z"/><path d="M4534.848 5803.842 L4534.848 2464.811 L3497.943 2464.811 C2925.276 2464.811 2461.038 2929.049 2461.038 3501.716 L2461.038 6840.747 L3497.943 6840.747 C4070.61 6840.747 4534.848 6376.509 4534.848 5803.842 Z"/></g>
@@ -2666,11 +2724,74 @@ sculpture.onclick=()=>{
  const label=flat?'شاهد المجسّم':'شاهد بناء الشعار';
  sculpture.setAttribute('aria-label',label);sculpture.querySelector('.artLabel span').textContent=label
 };
+const edition=$('#edition'),prints=$('#prints'),paper=$('.hero');
+let pageNo=0;
+new IntersectionObserver(([e])=>paper.classList.toggle('past',!e.isIntersecting)).observe(paper);
+function bindEdition(items){
+ const count=items.length;
+ pageNo%=count;
+ const sheets=items.map(p=>{
+  const im=new Image();
+  im.alt='';im.draggable=false;
+  im.src=img((p.id==='f1'?p.images?.[0]:null)?.id||application(p).id);
+  return im;
+ });
+ prints.replaceChildren(...sheets);
+ const title=$('#printName');
+ function draw(step=0){
+  pageNo=(pageNo+step+count)%count;
+  sheets.forEach((im,i)=>{
+   const k=(i-pageNo+count)%count;
+   im.style.zIndex=count-k;
+   im.style.visibility=k>2?'hidden':'visible';
+   im.style.setProperty('--offset',['0%','4%','-4%'][k]||'0%');
+   im.style.setProperty('--turn',['-2deg','7deg','-8deg'][k]||'0deg');
+  });
+  const p=items[pageNo];
+  title.textContent=p.title.split('|')[0].trim();
+  prints.setAttribute('aria-label','افتح مشروع '+p.title);
+  $('#numberPrint').textContent=String(pageNo+1).padStart(2,'0')+' / '+String(count).padStart(2,'0');
+  for(const id of ['#beforePrint','#afterPrint'])$(id).hidden=count===1;
+ }
+ draw();
+ let start=null,skip=false;
+ function turn(step){
+  const old=sheets[pageNo];
+  draw(step);
+  if(count>1&&!matchMedia('(prefers-reduced-motion:reduce)').matches)
+   old.animate([{translate:'0',opacity:1,zIndex:10},{translate:step*38+'% 2%',opacity:0,zIndex:10,offset:.48},{translate:'0',opacity:1,zIndex:1}],{duration:420,easing:'ease-out'});
+ }
+ $('#beforePrint').onclick=()=>turn(-1);
+ $('#afterPrint').onclick=()=>turn(1);
+ prints.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();turn(e.key==='ArrowLeft'?1:-1)}};
+ prints.onpointerdown=e=>{if(!e.isPrimary)return;skip=false;start=e.clientX;prints.setPointerCapture(e.pointerId)};
+ prints.onpointermove=e=>{
+  if(start===null||count<2||!e.isPrimary)return;
+  const x=e.clientX-start;
+  if(Math.abs(x)>8)skip=true;
+  prints.style.translate=Math.max(-42,Math.min(42,x*.45))+'px';
+ };
+ prints.onpointercancel=()=>{start=null;prints.style.translate=''};
+ prints.onpointerup=e=>{
+  if(start===null||!e.isPrimary)return;
+  const dx=e.clientX-start;
+  prints.onpointercancel();
+  if(Math.abs(dx)>32&&count>1){skip=true;turn(Math.sign(dx))}
+ };
+ prints.onclick=e=>{if(!skip||!e.detail)openModal(items[pageNo]);skip=false};
+ title.onclick=()=>openModal(items[pageNo]);
+}
 function renderHero(){
- const mark=state.hero?.art==='mark';
- sculpture.hidden=!mark;$('#slider').hidden=mark;
- clearInterval(heroTimer);if(mark)return;
-
+ const chosen=state.projects.filter(p=>p.hero&&application(p)?.id);
+ const items=chosen.length?chosen:state.projects.filter(p=>application(p)?.id).slice(0,4);
+ const usePaper=!['model','slides'].includes(state.hero?.art)&&items.length>0;
+ const mark=state.hero?.art==='model'||!items.length;
+ paper.classList.toggle('paper',usePaper);
+ edition.hidden=!usePaper;
+ sculpture.hidden=!mark;$('#slider').hidden=mark||usePaper;
+ clearInterval(heroTimer);
+ if(usePaper)return bindEdition(items);
+ if(mark)return;
   const box=$('#slider');if(!box)return;
   const dots=box.querySelector('.dots');
   box.querySelectorAll('.slide').forEach(s=>s.remove());
@@ -3888,9 +4009,9 @@ function heroPanel(){
 
   /* —— كلام أول الصفحة —— */
   const styleSelect=el('select');
- styleSelect.append(new Option('مجسّم MT وشبكة بناء الشعار','mark'),new Option('عرض المشاريع المتحرك','slides'));
- styleSelect.value=state.hero.art==='mark'?'mark':'slides';
- styleSelect.onchange=()=>{state.hero.art=styleSelect.value;mark()};
+ styleSelect.append(new Option('مطبوعات بالسحب','folio'),new Option('مجسّم MT وشبكة بناء الشعار','model'),new Option('عرض المشاريع المتحرك','slides'));
+ styleSelect.value=['slides','model'].includes(state.hero.art)?state.hero.art:'folio';
+ styleSelect.onchange=()=>{state.hero.art=styleSelect.value;mark();renderHero()};
  r.append(field('تصميم الواجهة الرئيسية',styleSelect));
  const hc=el('div','ahead');hc.append(el('b',null,'كلام أول الصفحة'));r.append(hc);
   r.append(el('p','note','النص اللي يطلع أول الصفحة: السطر الأول، ثم كلمة ملوّنة في السطر الثاني، ثم باقي السطر، وتحتها الوصف. التعديل يظهر فورًا في الصفحة، ويوصل للزوار بعد «حفظ ونشر».'));
