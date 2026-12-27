@@ -1,7 +1,7 @@
 /* MT Portfolio — service worker (v6.00 BETA)
    شبكة أولًا للصفحة و data.json (حتى ما تعلق على نسخة قديمة)، وكاش أولًا للصور والخطوط. */
-const V='mt2-studio-v1';
-const SHELL=['/','/index.html','/data.json','/manifest.webmanifest','/images/og-cover.png','/studio.css','/admin.html'].map(path=>'.'+path);
+const V='mt2-studio-v3';
+const SHELL=['/','/index.html','/data.json','/manifest.webmanifest','/images/og-cover.png','/studio.css?v=3','/mt-cobalt.webp','/admin.html'].map(path=>'.'+path);
 self.addEventListener('install',e=>{
   self.skipWaiting();
   e.waitUntil(caches.open(V).then(c=>Promise.allSettled(SHELL.map(u=>c.add(new Request(u,{cache:'reload'}))))).catch(()=>{}));

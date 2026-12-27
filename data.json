@@ -385,26 +385,26 @@
       "btnText": "#ffffff"
     },
     "wine": {
-      "bg": "#f2f2f2",
+      "bg": "#f8f8f4",
       "panel": "#ffffff",
-      "panel2": "#ede7dc",
-      "text": "#222223",
-      "muted": "#5f5b52",
-      "accent": "#343334",
-      "accent2": "#343334",
-      "line": "#ede7dc",
-      "btnText": "#f7f2e0"
+      "panel2": "#e9effe",
+      "text": "#11162b",
+      "muted": "#51566b",
+      "accent": "#1649e7",
+      "accent2": "#1541c5",
+      "line": "#d7dbe2",
+      "btnText": "#ffffff"
     },
     "dark": {
-      "bg": "#0c1118",
-      "panel": "#141a24",
-      "panel2": "#1e2633",
-      "text": "#f3f4f7",
-      "muted": "#aeb5c2",
-      "accent": "#7789a7",
-      "accent2": "#9abcf4",
-      "line": "#2b3340",
-      "btnText": "#0f151f"
+      "bg": "#0d1120",
+      "panel": "#171e33",
+      "panel2": "#222e54",
+      "text": "#f1f4ff",
+      "muted": "#b9c3de",
+      "accent": "#2858ee",
+      "accent2": "#91acff",
+      "line": "#333c53",
+      "btnText": "#ffffff"
     }
   },
   "cats": [
@@ -468,10 +468,10 @@
     }
   ],
   "hero": {
-    "l1": "هويات بصرية",
-    "hi": "تترك أثرًا",
-    "l2": "لا يُنسى",
-    "lead": "أنا MT، مصمم جرافيك. أصمّم الشعارات والهويات وأطبّقها على التغليف والمطبوعات والمحتوى الرقمي.",
+    "l1": "أصمّم هويّات",
+    "hi": "تتكلّم",
+    "l2": "عربي.",
+    "lead": "أنا MT، مصمّم جرافيك. أرسم الحروف وأبني حولها هوية تعيش على واجهة محلّك، وعلى العلبة اللي يأخذها عميلك معه.",
     "colors": {
       "light": {
         "cTitle": "",
@@ -480,7 +480,7 @@
       },
       "wine": {
         "cTitle": "",
-        "cHi": "#000000",
+        "cHi": "",
         "cLead": ""
       },
       "dark": {
@@ -488,12 +488,13 @@
         "cHi": "",
         "cLead": ""
       }
-    }
+    },
+    "art": "mark"
   },
   "ribbonDir": "ltr",
   "services": {
     "title": "خدماتي",
-    "sub": "مجموعة خدمات للأفراد والمشاريع والعلامات التجارية.",
+    "sub": "اختر الخدمة اللي تناسبك وابدأ طلبك مباشرة.",
     "items": [
       "هويات بصرية وشعارات",
       "تصاميم سوشيال ميديا",
@@ -513,14 +514,14 @@
     "hero": true,
     "herotext": true,
     "works": true,
-    "badges": true,
+    "badges": false,
     "services": true,
     "process": true,
     "numbers": false,
     "timeline": false,
     "reviews": true,
-    "ribbon": true,
-    "clients": true,
+    "ribbon": false,
+    "clients": false,
     "faq": true,
     "contact": true
   },
