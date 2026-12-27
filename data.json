@@ -1,0 +1,636 @@
+{
+  "projects": [
+    {
+      "id": "f1",
+      "title": "ملذ | معمل حلويات",
+      "desc": "شعار بخط الثلث وألوان مستوحاة من القهوة والكراميل على الأكواب وأكياس التغليف.",
+      "cat": "brand",
+      "icons": [
+        "brand"
+      ],
+      "g": "c5",
+      "images": [
+        {
+          "id": "4954ac9cdf4a152fc58bef2dd02f4bdf"
+        },
+        {
+          "id": "adc3a1cb0d99d7ad3385d32273042c8b"
+        },
+        {
+          "id": "8e222243e33dbf6f71a71391aa2181b6"
+        },
+        {
+          "id": "90f05e82a1ef1879497305b354588fcf"
+        },
+        {
+          "id": "3f82852c1cca956b3e493e90e301fec4"
+        },
+        {
+          "id": "1581968caffd340529285a7709985774"
+        },
+        {
+          "id": "3db950dac3a3333704025a4def8ac9e7"
+        },
+        {
+          "id": "a2c77679acb09219e28dc2494c51ebf5"
+        }
+      ],
+      "cover": {
+        "id": "4cdec8fa099c2c094e6ac613765e4fec"
+      },
+      "hero": true,
+      "year": "",
+      "role": "",
+      "client": "",
+      "link": ""
+    },
+    {
+      "id": "pmxn9133c",
+      "title": "خيال | استوديو إبداعي",
+      "desc": "حرف الخاء داخل نافذة، بدرجات الأزرق والفيروزي على لوحات الاستوديو ومطبوعاته.",
+      "cat": "brand",
+      "icons": [
+        "brand"
+      ],
+      "images": [
+        {
+          "id": "006115ec6ccf24259496842d9e5ae9c4"
+        },
+        {
+          "id": "157e325a518140f9e6239f2117014355"
+        },
+        {
+          "id": "4260b3d77a6fc1d02a57204dfb7524b2"
+        },
+        {
+          "id": "8b916b1ebbf44e75377ef3bfc1e9b66c"
+        },
+        {
+          "id": "8cac6a902fe7c29976b212aaf60a15fe"
+        },
+        {
+          "id": "b9b4a924d2abbccf6a1b6effa4ad8879"
+        },
+        {
+          "id": "e75a371698cd9a75bc990445a631bbe1"
+        },
+        {
+          "id": "f2876c217a695e779d510e6a5ade3ffa"
+        },
+        {
+          "id": "43bf2d28a2dea76159454c3d8f67049c"
+        }
+      ],
+      "cover": {
+        "id": "6ba6d37132d06be9c6bd877fc27215a6"
+      },
+      "g": "c6",
+      "hero": true,
+      "year": "2025",
+      "role": "هوية بصرية",
+      "client": "خيال",
+      "link": ""
+    },
+    {
+      "id": "f2",
+      "title": "نزل | مطعم شعبي",
+      "desc": "هوية لمطعم شعبي تستعير ألوانها وزخارفها من النسيج التقليدي، من القائمة إلى علب الوجبات.",
+      "cat": "brand",
+      "icons": [
+        "brand",
+        "design"
+      ],
+      "g": "c1",
+      "images": [
+        {
+          "id": "7dd982889c0dc8961a2b48bbf2373844"
+        },
+        {
+          "id": "669ec5a864b5b1e5e7a05bd83b3f9c1f"
+        },
+        {
+          "id": "e200fd4aa63494cbdd8a01661058f34c"
+        },
+        {
+          "id": "79e90e06b9ee11e05338d5d7b6516d7b"
+        },
+        {
+          "id": "1332e2bd6adbce83593d8ec68abf6550"
+        },
+        {
+          "id": "0081bef718e30acd089aebe5d9c0c6a5"
+        },
+        {
+          "id": "1acf767ccbb0110209803bf5536f5639"
+        },
+        {
+          "id": "6884c5c692fe4c4d94bf990622899122"
+        },
+        {
+          "id": "7feee443d99032969289c0ba569136c8"
+        },
+        {
+          "id": "dc8c37de2998b280c174f374b79a8f9c"
+        },
+        {
+          "id": "0fc11121aa37111bcb7a59845171e055"
+        },
+        {
+          "id": "64c0ee70148d079c3fec7e8ae4ce0da4"
+        },
+        {
+          "id": "4395bb7e287409f42b9937415e03b952"
+        }
+      ],
+      "cover": {
+        "id": "a49bd9558d0704e596c681e7e6139882"
+      },
+      "hero": true,
+      "year": "",
+      "role": "",
+      "client": "",
+      "link": ""
+    },
+    {
+      "id": "f3",
+      "title": "تامر الصاوي | منصة تعليمية",
+      "desc": "هوية وموقع لمنصة القدرات والتحصيلي. يجمع الرمز بين الكتاب والقلم وحرف T.",
+      "cat": "brand",
+      "icons": [
+        "brand",
+        "design"
+      ],
+      "g": "c2",
+      "images": [
+        {
+          "id": "d4307b8a8bfc47a9092f2ef691054939"
+        },
+        {
+          "id": "b81f002ec78c52a725fd8efc5debeed5"
+        },
+        {
+          "id": "eac5debebfe5f9ed365b76829069779e"
+        },
+        {
+          "id": "9e91e39e586a19f5be741da8a433b821"
+        },
+        {
+          "id": "3fa8eddad69117c8531603cc2196bd9f"
+        },
+        {
+          "id": "d174b6b7922830faf8c020a259b0fb9a"
+        },
+        {
+          "id": "18ffc52bc31d5d3abef4cf37e061fbc9"
+        },
+        {
+          "id": "dc840f6f19d65842d672c228e1e538fb"
+        },
+        {
+          "id": "0a5ba159e44c24c746e3f99560196b40"
+        },
+        {
+          "id": "6afb13f2a682ceb6aad40a4f548ce054"
+        },
+        {
+          "id": "e5f03a6dbaa2edc1cb835ca7979e2975"
+        },
+        {
+          "id": "a14f59e5491b96645c644331b892c2c2"
+        },
+        {
+          "id": "a33b6c3ac7c74bd4f7c86c004e653280"
+        },
+        {
+          "id": "c2320ce65c3d07f59ab1fa4c2cf91a10"
+        },
+        {
+          "id": "d2de3bcb9a3ba42daa2079035e382caf"
+        },
+        {
+          "id": "fbe51d81a0e3adf28da6ef063eed8631"
+        },
+        {
+          "id": "e02ea0dd60752f5abaf5f7352a0081db"
+        }
+      ],
+      "cover": {
+        "id": "5bd5b28bbb62ac8bf86079654ae321eb"
+      },
+      "hero": true,
+      "year": "",
+      "role": "",
+      "client": "",
+      "link": ""
+    }
+  ],
+  "clients": [
+    {
+      "id": "cmxlsn2l1",
+      "name": "TAMER ELSAWI",
+      "logo": {
+        "id": "1b0354c4f807f3d4c4a36b3d71a1b9d4",
+        "ext": "svg"
+      }
+    },
+    {
+      "id": "cmxlsnab9",
+      "name": "KHIAL",
+      "logo": {
+        "id": "8eecb52d9967e058725c25c4ca4f3471",
+        "ext": "svg"
+      }
+    },
+    {
+      "id": "cmxlsndx7",
+      "name": "MALATH",
+      "logo": {
+        "id": "32a01d55b390831fcbf9f1b0bd812e24",
+        "ext": "svg"
+      }
+    },
+    {
+      "id": "cmxlsny5j",
+      "name": "NUZUL",
+      "logo": {
+        "id": "5b4da9ba8181b7b837e4b9ba469aee8b",
+        "ext": "svg"
+      }
+    }
+  ],
+  "social": {
+    "instagram": "",
+    "behance": "https://www.behance.net/0f1ed84f"
+  },
+  "badges": [
+    {
+      "id": "b2",
+      "text": "ألوان تحكي",
+      "shape": "corner",
+      "only": false,
+      "icon": "palette",
+      "img": null
+    },
+    {
+      "id": "bmy12q81b",
+      "text": "وسم جديد",
+      "shape": "corner",
+      "icon": "bulb",
+      "img": null,
+      "only": true
+    },
+    {
+      "id": "b1",
+      "text": "تصميم بهوية",
+      "shape": "corner",
+      "only": false,
+      "icon": "pen",
+      "img": null
+    },
+    {
+      "id": "b3",
+      "text": "هوية كاملة",
+      "shape": "corner",
+      "only": false
+    },
+    {
+      "id": "bmy0yf4uv",
+      "text": "",
+      "shape": "corner",
+      "icon": "sparkle",
+      "img": null,
+      "only": true
+    },
+    {
+      "id": "b4",
+      "text": "تنفيذ سريع",
+      "shape": "corner",
+      "only": false
+    },
+    {
+      "id": "bmxquvvzx",
+      "text": "تميز",
+      "shape": "corner",
+      "img": null,
+      "icon": "",
+      "only": false
+    },
+    {
+      "id": "bmy12q6ur",
+      "text": "وسم جديد",
+      "shape": "corner",
+      "icon": "layers",
+      "img": null,
+      "only": true
+    }
+  ],
+  "tags": [
+    {
+      "id": "design",
+      "name": "تصميم",
+      "icon": "design",
+      "img": null
+    },
+    {
+      "id": "brand",
+      "name": "هوية",
+      "icon": "brand"
+    },
+    {
+      "id": "web",
+      "name": "موقع",
+      "icon": "web"
+    },
+    {
+      "id": "app",
+      "name": "تطبيق",
+      "icon": "app"
+    },
+    {
+      "id": "code",
+      "name": "برمجة",
+      "icon": "code"
+    },
+    {
+      "id": "video",
+      "name": "مونتاج",
+      "icon": "video"
+    },
+    {
+      "id": "print",
+      "name": "مطبوعات",
+      "icon": "print"
+    },
+    {
+      "id": "social",
+      "name": "سوشيال",
+      "icon": "social"
+    },
+    {
+      "id": "write",
+      "name": "كتابة",
+      "icon": "write"
+    }
+  ],
+  "theme": {
+    "light": {
+      "bg": "#f3fafc",
+      "panel": "#ffffff",
+      "panel2": "#e0f2f5",
+      "text": "#122b30",
+      "muted": "#4c6f76",
+      "accent": "#0c8097",
+      "accent2": "#0f4b57",
+      "line": "#d0e7ec",
+      "btnText": "#ffffff"
+    },
+    "wine": {
+      "bg": "#f2f2f2",
+      "panel": "#ffffff",
+      "panel2": "#ede7dc",
+      "text": "#222223",
+      "muted": "#5f5b52",
+      "accent": "#343334",
+      "accent2": "#343334",
+      "line": "#ede7dc",
+      "btnText": "#f7f2e0"
+    },
+    "dark": {
+      "bg": "#0c1118",
+      "panel": "#141a24",
+      "panel2": "#1e2633",
+      "text": "#f3f4f7",
+      "muted": "#aeb5c2",
+      "accent": "#7789a7",
+      "accent2": "#9abcf4",
+      "line": "#2b3340",
+      "btnText": "#0f151f"
+    }
+  },
+  "cats": [
+    {
+      "id": "brand",
+      "name": "الهويات البصرية",
+      "hidden": false
+    },
+    {
+      "id": "web",
+      "name": "مواقع وتطبيقات",
+      "hidden": true
+    },
+    {
+      "id": "social",
+      "name": "سوشيال وبانرات",
+      "hidden": true
+    },
+    {
+      "id": "print",
+      "name": "كتب ومطبوعات",
+      "hidden": true
+    }
+  ],
+  "brand": {
+    "logo": {
+      "id": "715e153d454a8b26c3c27a920008959d",
+      "ext": "svg"
+    },
+    "favicon": {
+      "id": "f4c29b99254ce5d6fa4cb6e5926b5dea",
+      "ext": "png"
+    },
+    "side": "flip",
+    "size": 38
+  },
+  "ribbon": [
+    "هويات بصرية",
+    "شعارات",
+    "تصاميم سوشيال ميديا",
+    "بانرات وبوسترات",
+    "مطبوعات",
+    "تصميم تغليف",
+    "أغلفة ومنشورات"
+  ],
+  "faq": [
+    {
+      "id": "faq1",
+      "q": "كيف أبدأ مشروعي معك؟",
+      "a": "عبّ نموذج «عندك فكرة؟» تحت وقل لي فكرتك والهدف منها، وبتواصل معك واتساب على الرقم اللي كتبته بخطة وسعر."
+    },
+    {
+      "id": "faq2",
+      "q": "كيف تمشي مراحل العمل؟",
+      "a": "نبدأ بفهم المطلوب والجمهور، بعدها أقدم لك المفهوم الأولي، وبعد ما تعتمده أنفذ وأسلم الملفات النهائية."
+    },
+    {
+      "id": "faq3",
+      "q": "وش أجهّز قبل طلب التصميم؟",
+      "a": "اسم المشروع، وصف بسيط لنشاطه وجمهوره، وأمثلة قريبة من ذوقك لو توفرت."
+    }
+  ],
+  "hero": {
+    "l1": "هويات بصرية",
+    "hi": "تترك أثرًا",
+    "l2": "لا يُنسى",
+    "lead": "أنا MT، مصمم جرافيك. أصمّم الشعارات والهويات وأطبّقها على التغليف والمطبوعات والمحتوى الرقمي.",
+    "colors": {
+      "light": {
+        "cTitle": "",
+        "cHi": "",
+        "cLead": ""
+      },
+      "wine": {
+        "cTitle": "",
+        "cHi": "#000000",
+        "cLead": ""
+      },
+      "dark": {
+        "cTitle": "",
+        "cHi": "",
+        "cLead": ""
+      }
+    }
+  },
+  "ribbonDir": "ltr",
+  "services": {
+    "title": "خدماتي",
+    "sub": "مجموعة خدمات للأفراد والمشاريع والعلامات التجارية.",
+    "items": [
+      "هويات بصرية وشعارات",
+      "تصاميم سوشيال ميديا",
+      "بانرات وبوسترات",
+      "مواقع بورتفوليو",
+      "كتب ومطبوعات"
+    ]
+  },
+  "stripSize": 48,
+  "site": {
+    "name": "MT",
+    "role": "مصمم جرافيك",
+    "url": "",
+    "email": "mustafrh22@gmail.com"
+  },
+  "show": {
+    "hero": true,
+    "herotext": true,
+    "works": true,
+    "badges": true,
+    "services": true,
+    "process": true,
+    "numbers": false,
+    "timeline": false,
+    "reviews": true,
+    "ribbon": true,
+    "clients": true,
+    "faq": true,
+    "contact": true
+  },
+  "whatsapp": {
+    "on": true,
+    "number": "966570965150",
+    "text": "السلام عليكم انا معجب",
+    "mode": "icon",
+    "side": "left"
+  },
+  "reviews": [],
+  "img": {
+    "q": "high",
+    "max": 1800
+  },
+  "avail": {
+    "on": true,
+    "status": "open",
+    "text": "متاح لمشاريع جديدة"
+  },
+  "process": {
+    "title": "خطوات العمل",
+    "sub": "أربع خطوات واضحة من الفكرة للتسليم.",
+    "items": [
+      {
+        "id": "ps1",
+        "title": "الفكرة والاستماع",
+        "desc": "نتكلم عن مشروعك وجمهورك وأهدافك، ونحدد نطاق الشغل والمواعيد."
+      },
+      {
+        "id": "ps2",
+        "title": "البحث والاتجاه",
+        "desc": "أجمع مراجع السوق وأقترح اتجاهات بصرية، ونختار الاتجاه اللي يمثلك."
+      },
+      {
+        "id": "ps3",
+        "title": "التصميم والمراجعات",
+        "desc": "أصمم وأعرض النسخ، ونعدّل معًا لين نوصل للنسخة اللي ترضيك."
+      },
+      {
+        "id": "ps4",
+        "title": "التسليم",
+        "desc": "أسلّم الملفات بكل صيغها ومقاساتها، مع دليل استخدام سريع."
+      }
+    ]
+  },
+  "order": [
+    "works",
+    "clients",
+    "process",
+    "services",
+    "reviews",
+    "timeline",
+    "numbers",
+    "faq",
+    "contact"
+  ],
+  "mode": "wine",
+  "stats": {
+    "title": "أرقامي",
+    "sub": "أرقام مختصرة عن الشغل اللي سويته.",
+    "items": [
+      {
+        "id": "n1",
+        "value": "120",
+        "suffix": "+",
+        "label": "مشروع منفّذ"
+      },
+      {
+        "id": "n2",
+        "value": "45",
+        "suffix": "+",
+        "label": "عميل سعيد"
+      },
+      {
+        "id": "n3",
+        "value": "6",
+        "suffix": "",
+        "label": "سنوات خبرة"
+      },
+      {
+        "id": "n4",
+        "value": "98",
+        "suffix": "%",
+        "label": "رضا العملاء"
+      }
+    ]
+  },
+  "timeline": {
+    "title": "المسار",
+    "sub": "محطات مهمة في الطريق.",
+    "items": [
+      {
+        "id": "t1",
+        "year": "2019",
+        "title": "البداية",
+        "text": "أول مشاريع في الهوية البصرية."
+      },
+      {
+        "id": "t2",
+        "year": "2021",
+        "title": "التوسّع",
+        "text": "الانتقال لتصميم المواقع والسوشيال."
+      },
+      {
+        "id": "t3",
+        "year": "2024",
+        "title": "اليوم",
+        "text": "شغل مع علامات تجارية في الخليج."
+      }
+    ]
+  }
+}
