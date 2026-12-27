@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="wine" data-viewer-font="anthropic"><head>
+<html lang="ar" dir="rtl" data-theme="wine" data-hdr="flip" class="hide-ribbon hide-badges hide-clients hide-numbers hide-timeline"><head>
 <meta charset="utf-8">
 <script>
 /* جامع الأخطاء: يسجل أي خطأ/سكربت ما اشتغل قبل أي شي ثاني */
@@ -1193,7 +1193,7 @@ img,svg,video,canvas{max-width:100%}
   document.addEventListener('DOMContentLoaded',function(){apply(h.getAttribute('data-theme')||saved())});
 })();
 </script>
-<link rel="stylesheet" href="studio.css?v=3"></head>
+<link rel="stylesheet" href="studio.css?v=4"></head>
 <body>
 <header><div class="wrap"><nav>
   <a class="logo" href="#top" aria-label="MT" id="hdrLogo"><i class="mk"></i></a>
@@ -1213,7 +1213,7 @@ img,svg,video,canvas{max-width:100%}
     <i class="mk hero-wm" aria-hidden="true"></i>
     <div class="herotext">
       <div class="brandline"><span id="hdrName">MT · مصمم جرافيك</span></div>
-      <div class="avail" id="avail" hidden><i aria-hidden="true"></i><span id="availTxt">متاح لمشاريع جديدة</span></div>
+      <div class="avail" id="avail"><i aria-hidden="true"></i><span id="availTxt">متاح لمشاريع جديدة</span></div>
       <h1 class="ar-h">أصمّم هويّات<br><i>تتكلّم</i> عربي.</h1>
       <p class="lead">أنا MT، مصمّم جرافيك. أرسم الحروف وأبني حولها هوية تعيش على واجهة محلّك، وعلى العلبة اللي يأخذها عميلك معه.</p>
       <div class="cta">
@@ -1236,7 +1236,7 @@ img,svg,video,canvas{max-width:100%}
 <g fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-width="23"><path d="M1036.905 0 L6995.885 0 L6995.885 1036.905 C6995.885 1609.572 6531.647 2073.81 5958.98 2073.81 L0 2073.81 L0 1036.905 C0 464.238 464.238 0 1036.905 0 Z"/><path d="M2073.81 6285.906 L2073.81 2464.811 L1036.905 2464.811 C464.238 2464.811 0 2929.049 0 3501.716 L0 7322.811 L1036.905 7322.811 C1609.572 7322.811 2073.81 6858.573 2073.81 6285.906 Z"/><path d="M6995.885 6285.906 L6995.885 2464.811 L5958.98 2464.811 C5386.313 2464.811 4922.075 2929.049 4922.075 3501.716 L4922.075 7322.811 L5958.98 7322.811 C6531.647 7322.811 6995.885 6858.573 6995.885 6285.906 Z"/><path d="M4534.848 5803.842 L4534.848 2464.811 L3497.943 2464.811 C2925.276 2464.811 2461.038 2929.049 2461.038 3501.716 L2461.038 6840.747 L3497.943 6840.747 C4070.61 6840.747 4534.848 6376.509 4534.848 5803.842 Z"/></g>
 <g fill="var(--bg)" stroke="currentColor" stroke-width="22"><circle cx="1036.905" cy="0" r="61"/><circle cx="6995.885" cy="0" r="61"/><circle cx="6995.885" cy="1036.905" r="61"/><circle cx="0" cy="2073.81" r="61"/><circle cx="0" cy="1036.905" r="61"/><circle cx="2073.81" cy="6285.906" r="61"/><circle cx="2073.81" cy="2464.811" r="61"/><circle cx="1036.905" cy="2464.811" r="61"/><circle cx="0" cy="7322.811" r="61"/><circle cx="1036.905" cy="7322.811" r="61"/><circle cx="6995.885" cy="6285.906" r="61"/><circle cx="6995.885" cy="2464.811" r="61"/><circle cx="5958.98" cy="2464.811" r="61"/><circle cx="4922.075" cy="7322.811" r="61"/><circle cx="5958.98" cy="7322.811" r="61"/><circle cx="4534.848" cy="5803.842" r="61"/><circle cx="4534.848" cy="2464.811" r="61"/><circle cx="3497.943" cy="2464.811" r="61"/><circle cx="2461.038" cy="6840.747" r="61"/><circle cx="3497.943" cy="6840.747" r="61"/></g></svg>
 <span class="artLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M4 8V4h4m8 0h4v4m0 8v4h-4m-8 0H4v-4M4 12h16M12 4v16"/></g></svg><span>شاهد بناء الشعار</span></span></button>
-<div class="slider" id="slider" aria-label="أعمال مختارة">
+<div class="slider" id="slider" hidden aria-label="أعمال مختارة">
       <div class="dots" data-dyn=""></div>
     </div>
     </div>
@@ -5533,7 +5533,8 @@ if('serviceWorker' in navigator&&location.protocol==='https:'){
   window.addEventListener('load',()=>{try{navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{})}catch(e){}});
 }
 (async()=>{
-  try{const r=await fetch('data.json?'+Date.now(),{cache:'no-store'});if(r.ok)setState(await r.json())}catch(e){}
+  applyShow();renderHero();renderLogo();renderAccounts();renderHeroCopy();renderAvail();
+  try{const r=await fetch('data.json?'+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(5000)});if(r.ok)setState(await r.json())}catch(e){}
   try{let own=null;try{own=localStorage.getItem('mt-theme')}catch(_){}if(!own&&state.mode)applyMode(state.mode,false)}catch(e){}
   try{UNDO.settled=JSON.stringify(statePayload())}catch(e){}
   /* كل رسم داخل try/catch — خطأ واحد ما يوقف الصفحة كلها */
