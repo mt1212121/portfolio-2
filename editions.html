@@ -1,0 +1,80 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>MT — أعمال التصميم</title>
+<style>
+@font-face{font-family:mt;src:url(fonts/thmanyahsans-regular.woff2)}@font-face{font-family:mt;font-weight:700;src:url(fonts/thmanyahsans-black.woff2)}
+*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{font:17px/1.6 mt;background:#141412;color:#fff;--x:clamp(20px,5vw,92px)}button,a{color:inherit;background:none;font:inherit;border:0;cursor:pointer;text-decoration:none;padding:0;touch-action:manipulation}button{min-height:44px}a:hover,button:hover{text-decoration:underline;text-underline-offset:5px}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header,footer{padding:18px var(--x)}header{position:relative;z-index:3}header a:last-child{border-bottom:1px solid}strong{font:1000 38px/.95 Arial;letter-spacing:-4px;direction:ltr}small,output{font:14px monospace;direction:ltr}img{display:block;width:100%;object-fit:cover}footer{flex-wrap:wrap;padding-block:42px;border-top:1px solid #8886}footer a:first-child{font-size:clamp(26px,4vw,60px);font-weight:bold}footer a:last-child{font-family:Arial}
+.film header{position:absolute;inset:0 0 auto}
+.scene{height:100svh;min-height:515px;position:relative;display:flex;flex-direction:column;justify-content:end;padding:0 var(--x) max(28px,5svh);isolation:isolate;touch-action:pan-y pinch-zoom}
+.scene img,.scene:before{position:absolute;inset:0;height:100%;z-index:-2}
+.scene:before{content:'';background:linear-gradient(#0009,transparent 26%,transparent 42%,#000c 92%);z-index:-1}
+.scene h1{font-size:clamp(62px,12vw,166px);line-height:1.18;text-align:right}
+.scene .row{margin-top:26px;border-top:1px solid #fff7;padding-top:13px}
+.scene button{min-width:46px;font-size:24px}.scene .row button:first-child{font-size:18px;margin-inline-end:auto}
+.roll{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:4px}.roll img{aspect-ratio:1.4}.roll button[aria-current=true]{outline:3px solid white;outline-offset:-4px}
+.press{background:#faf2df;color:#411d14}.press header{border-bottom:3px double}
+.press h1{color:#bd301c;font:bold clamp(60px,14vw,192px)/1.26 'Times New Roman',serif;text-align:center;margin-block:26px}
+.press main{padding:0 var(--x) 65px;max-width:1550px;margin:auto}
+.press .row{padding:8px 0;border-block:1px solid;font-size:15px}
+.spread{display:grid;grid-template-columns:1.4fr 1fr;gap:5vw;margin-top:28px;align-items:start}
+.spread button{text-align:start}.spread button:nth-child(even){margin-top:8vw}
+.spread img{aspect-ratio:1.35}.spread button:nth-child(even) img{aspect-ratio:.95}
+.spread h2{font:700 clamp(34px,5vw,66px)/1.5 'Times New Roman',serif}.spread p{max-width:46ch}
+@media(max-width:660px){.spread{display:block}.spread button,.spread button:nth-child(even){margin:0 0 38px;width:100%}.spread button:nth-child(even){width:86%;margin-inline-start:14%}.spread img{aspect-ratio:1.16}}
+.lab{background:#e7ecff;color:#1622bf}.lab main{max-width:1280px;margin:auto;padding:2vw var(--x) 64px}.lab h1{font-size:clamp(36px,6vw,84px);line-height:1.3;margin-bottom:20px}
+.compare{position:relative;height:clamp(310px,55svh,655px);--cut:45%;direction:ltr;isolation:isolate}
+.compare img,.compare input{position:absolute;inset:0;height:100%;width:100%;margin:0}
+.compare img+img{clip-path:inset(0 0 0 var(--cut))}
+.compare input{opacity:0;cursor:ew-resize;z-index:2}
+.compare:focus-within{outline:3px solid;outline-offset:3px}
+.compare b{position:absolute;left:var(--cut);height:100%;border-left:2px solid white}
+.compare b:after{content:'↔';position:absolute;top:50%;transform:translate(-50%,-50%);font:26px/48px Arial;width:48px;text-align:center;background:white;border-radius:100%}
+.lab .row{margin:10px 0 22px;font-size:15px}.entry{width:100%;border-top:1px solid;display:flex;align-items:center;gap:20px;padding:10px 0;font-size:clamp(19px,3vw,35px);font-weight:bold}.entry[aria-pressed=true]:after{content:'●';font-size:15px;margin-inline-start:auto}.lab #open{border-bottom:1px solid;font-weight:bold}
+dialog{border:none;padding:0;background:#121212;color:white;width:100%;height:100dvh;max-width:none;max-height:none;overscroll-behavior:contain}
+dialog .row{position:sticky;top:0;padding:8px var(--x);background:#121212;z-index:1}dialog section{max-width:1120px;margin:auto}dialog p{padding:30px var(--x);max-width:60ch;font-size:20px}dialog img{height:auto}
+body:has(dialog[open]){overflow:hidden}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:enter .38s cubic-bezier(.22,1,.36,1)}@keyframes enter{from{transform:translateY(50px);opacity:0}}}
+</style>
+<header><strong>MT</strong><span>تصميم هويّات</span><a href="./#contact">تواصل معي ↖</a></header>
+<main></main><footer><a href="./#contact">ابدأ مشروعك ↖</a><a href="https://www.behance.net/0f1ed84f">Behance ↗</a></footer>
+<dialog aria-label="تفاصيل المشروع"><div class="row"><h2></h2><button onclick="this.closest('dialog').close()">إغلاق ×</button></div><section></section><footer><a href="./#contact">اطلب تصميمًا مشابهًا ↖</a></footer></dialog>
+<script>
+const $=s=>document.querySelector(s),main=$('main'),mode=location.search.slice(1),num=i=>String(i+1).padStart(2,'0');
+const file=a=>'images/'+a.id+'.webp',nameOf=p=>p.title.split('|')[0].trim(),pic=(p,i)=>file(p.images?.[i]||p.cover||p.images[0]);
+const art=p=>pic(p,({f1:4,f2:9,pmxn9133c:7,f3:13})[p.id]||0);
+function openWork(p){
+ const d=$('dialog'),s=$('dialog section');
+ $('dialog h2').textContent=nameOf(p);
+ const intro=document.createElement('p');intro.textContent=p.desc||'';s.replaceChildren(intro);
+ for(const a of p.images?.length?p.images:[p.cover]){
+ const im=new Image();im.loading='lazy';im.src=file(a);im.alt=p.title;s.append(im)}
+ d.showModal();d.scrollTop=0;
+}
+function build(list){
+ let i=0;
+ document.body.className=['press','lab'].includes(mode)?mode:'film';
+ if(mode==='press'){
+ main.innerHTML='<div class="row"><span>أعمال مختارة</span><small>MT / DESIGN STUDIO</small></div><h1>حبر وورق</h1><div class="spread"></div>';
+ list.forEach((p,j)=>{
+ const b=document.createElement('button');b.innerHTML='<img alt=""><h2></h2><p></p>';
+ b.children[0].loading=j>1?'lazy':'eager';b.children[0].src=art(p);
+ b.children[1].textContent=num(j)+'  /  '+nameOf(p);b.children[2].textContent=p.desc;b.onclick=()=>openWork(p);$('.spread').append(b)
+ });return}
+ if(mode==='lab'){
+ main.innerHTML='<h1>من الشعار للتطبيق</h1><div class="compare"><img alt="تطبيق الهوية"><img alt="الشعار"><b></b><input aria-label="اسحب للمقارنة" type="range" min="2" max="98" value="45"></div><div class="row"><span>الشعار</span><button id="open">افتح المشروع ↖</button><span>التطبيق</span></div>';
+ $('input').oninput=e=>$('.compare').style.setProperty('--cut',e.target.value+'%');
+ $('#open').onclick=()=>openWork(list[i]);
+ function select(j){i=j;const p=list[i];$('.compare img').src=art(p);$('.compare img+img').src=pic(p,-1);
+ document.querySelectorAll('.entry').forEach((b,k)=>b.setAttribute('aria-pressed',j===k));$('#open').textContent='مشروع '+nameOf(p)+' ↖'}
+ list.forEach((p,j)=>{const b=document.createElement('button');b.className='entry';b.innerHTML='<small>'+num(j)+'</small>';b.append(p.title);b.onclick=()=>{select(j);$('.compare').scrollIntoView({block:'center'})};main.append(b)});select(0);return}
+ main.innerHTML='<div class="scene"><img draggable="false" alt=""><p></p><h1 aria-live="polite"></h1><div class="row"><button>شاهد المشروع ↖</button><button aria-label="السابق">→</button><output></output><button aria-label="التالي">←</button></div></div><div class="roll"></div>';
+ const scene=$('.scene'),img=$('.scene img'),source=p=>p.id==='f2'?pic(p,6):art(p);
+ function show(j){i=(j+list.length)%list.length;const p=list[i];img.src=source(p);
+ $('h1').textContent=nameOf(p);$('.scene p').textContent=p.title.split('|')[1]||'';$('output').textContent=num(i)+' / '+num(list.length-1);
+ document.querySelectorAll('.roll button').forEach((b,k)=>b.setAttribute('aria-current',k===i));
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)img.animate([{opacity:.45},{opacity:1}],{duration:380})}
+ list.forEach((p,j)=>{const b=document.createElement('button'),t=new Image();t.src=source(p);t.alt=p.title;b.append(t);b.onclick=()=>show(j);$('.roll').append(b)});
+ const [open,prev,next]=scene.querySelectorAll('button');open.onclick=()=>openWork(list[i]);prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);
+ let start;scene.onpointerdown=e=>{if(e.target.closest('button'))return;start=e.clientX;scene.setPointerCapture(e.pointerId)};
+ scene.onpointercancel=()=>start=null;scene.onpointerup=e=>{if(start!=null&&Math.abs(e.clientX-start)>35)show(i+Math.sign(e.clientX-start));start=null};show(list.length>2?list.findIndex(p=>p.id==='f2')<0?0:list.findIndex(p=>p.id==='f2'):0)
+}
+if(mode==='test'){document.body.style='margin:0;display:flex;direction:ltr;gap:8px';document.body.replaceChildren(...['film','press','lab'].map((m,j)=>{const f=document.createElement('iframe');f.src='?'+m;f.style='border:0;flex:none;width:'+([360,390,414][j])+'px;height:840px';return f}))}else fetch('data.json').then(r=>r.json()).then(d=>build(d.projects.filter(p=>p.cover||p.images?.length))).catch(()=>main.innerHTML='<a href="./#works">عرض الأعمال في الموقع الرئيسي</a>')
+</script></html>
